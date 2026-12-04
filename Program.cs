@@ -43,13 +43,27 @@
             #region Question 5
             /*Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable 
             int pages = 400; and print pages afterward. What do you expect to see, and why?*/
-            int pages = 400;
+            //int pages = 400;
 
-            AddBonusPages(pages);
+            //AddBonusPages(pages);
 
-            Console.WriteLine(pages);
+            //Console.WriteLine(pages);
 
             /*Value of pages won't change, because it is passed by value*/
+            #endregion
+
+            #region Question 6
+            /*Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0]. Call it 
+            with double[] prices = { 25.5, 40.0 }; and print prices[0] afterward. What do you expect to 
+            see, and why?*/
+
+            double[] prices = { 25.5, 40.0 };
+
+            ApplyDiscount(prices);
+
+            Console.WriteLine(prices[0]);
+
+            /*value is changed, because arrays are reference types, so we are passing "prices" which is a reference variable*/
             #endregion
         }
 
@@ -68,9 +82,16 @@
         #endregion
 
         #region Question 5
-        static void AddBonusPages(int pages)
+        //static void AddBonusPages(int pages)
+        //{
+        //    pages += 50;
+        //}
+        #endregion
+
+        #region Question 6
+        static void ApplyDiscount(double[] prices)
         {
-            pages += 50;
+            prices[0] -= 5.0;
         }
         #endregion
     }
