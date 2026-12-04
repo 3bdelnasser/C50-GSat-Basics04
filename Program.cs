@@ -116,7 +116,14 @@
             /*Using the PrintBookInfo method from the question above, call it by naming the
             parameters, passing pages before title.*/
 
-            PrintBookInfo(pages: 500, title: "Pragmatic Programmer");
+            //PrintBookInfo(pages: 500, title: "Pragmatic Programmer");
+            #endregion
+
+            #region Question 12
+            /*Write a method PrintAllTitles(params string[] titles) that prints each title on its own line.
+            Call it with three book titles.*/
+
+            PrintAllTitles("Book1", "Book2", "Book3");
             #endregion
         }
 
@@ -186,9 +193,19 @@
         #endregion
 
         #region Questoin 11
-        static void PrintBookInfo(string title, int pages = 300)
+        //static void PrintBookInfo(string title, int pages = 300)
+        //{
+        //    Console.WriteLine($"Title: {title}, Pages: {pages}");
+        //}
+        #endregion
+
+        #region Question 12
+        static void PrintAllTitles(params string[] titles)
         {
-            Console.WriteLine($"Title: {title}, Pages: {pages}");
+            for (int i = 0; i < titles.Length; i++)
+            {
+                Console.WriteLine(titles[i]);
+            }
         }
         #endregion
     }
